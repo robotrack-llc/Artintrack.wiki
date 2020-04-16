@@ -1,4 +1,7 @@
 [Artintrack](./Домашняя-страница)
+
+[Функции модуля `TrackCV`](./Функции-модуля-TrackCV)
+
 [Pre-installed models](./Предустановленные-модели)
 - [MNIST](./Распознавание-рукописных-цифр)
 - [ImageNet Classifier](./Классификатор-ImageNet)
