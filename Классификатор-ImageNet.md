@@ -1,3 +1,5 @@
+![ImageNet example](https://devblogs.nvidia.com/wp-content/uploads/2015/08/ILSVRC-Figure1-624x258.png)
+
 ## Вход сети
 
 `BGR` изображение `224`×`224` пикс.
