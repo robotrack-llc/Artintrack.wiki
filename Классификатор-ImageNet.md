@@ -1,4 +1,4 @@
-![ImageNet example](https://devblogs.nvidia.com/wp-content/uploads/2015/08/ILSVRC-Figure1-624x258.png)
+![ImageNet example](https://software.intel.com/sites/default/files/managed/38/28/person-vehicle-bike-detection-crossroad-0066.jpg)
 
 ## Вход сети
 
