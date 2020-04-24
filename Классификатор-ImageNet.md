@@ -26,6 +26,8 @@ trackcv_neural_class_count(0)
 
 ```cpp
 trackcv_neural_class_p(0, i)    // достоверность
+```
+```cpp
 trackcv_neural_class_id(0, i)   // ID
 ```
 
